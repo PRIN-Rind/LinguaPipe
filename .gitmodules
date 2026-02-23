@@ -1,0 +1,3 @@
+[submodule "ExSTRA"]
+	path = ExSTRA
+	url = https://github.com/flometis/ExSTRA.git
